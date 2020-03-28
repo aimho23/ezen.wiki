@@ -9,3 +9,5 @@ print (f'tf ${h5py.__version__}')
 
 
 ##https://github.com/rickiepark/GDL_code
+
+#http://www.bloter.net/archives/311614
